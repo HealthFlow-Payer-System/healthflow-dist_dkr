@@ -1,4 +1,9 @@
-# openIMIS dockerized
+# HealthFlow dockerized
+
+
+> **HealthFlow Payer System — Egypt context**
+>
+> This repository is maintained under [HealthFlow Payer System](https://github.com/HealthFlow-Payer-System), an Egypt-focused health-insurance platform built on openIMIS foundations. Egypt-specific localization is applied at the assembly and module boundaries; consult the repository-specific configuration and deployment documentation for the capabilities enabled here.
 
  This repository provides a Docker package for openIMIS that includes all components to quickly setup, test and demo the solution.
  
